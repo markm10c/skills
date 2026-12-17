@@ -5,6 +5,13 @@ description: Run an agent QA pass over a project's QA sheet on staging - drive t
 
 A pre-check before QA's first pass: does the build match the sheet's rows (the UI and the main flows)? QA still does the full pass. The agent never sets STATUS or touches QA's result columns.
 
+## Without Google Sheets or Artifact tools
+
+Check your tools first. If none can write to Google Sheets (e.g. in OpenCode):
+- Ask for the rows TSV instead of the sheet link. Someone with Sheets access exports it.
+- Skip the Sheet columns section. Write results to `agent-results.tsv` as below.
+- With no Artifact tool, stop after building `site/index.html` and give its path. Whoever uploads the results publishes the page and fills the sheet.
+
 ## Gather the inputs first
 
 Ask for these one at a time. Skip any question already answered in the arguments or earlier in the conversation.

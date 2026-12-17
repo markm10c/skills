@@ -5,6 +5,13 @@ description: Draft the up-front QA test rows for a project from its spec and fin
 
 Write the rows QA would prepare before testing starts. The rows describe what the spec and designs say should happen. QA reviews them, adds their own, and logs issues during testing. They are not exhaustive test plans.
 
+## Without a Google Sheets tool
+
+Check your tools first. If none can write to Google Sheets (e.g. in OpenCode):
+- Don't ask for the sheet. Draft once you have the spec.
+- Save the rows to `.claude/qa-sheets/<project>/rows-<model>.tsv` (e.g. `rows-deepseek.tsv`), with a header row: TOP LOCATION, SECTION, TEST CASE, EXPECTED. Don't write `rows.tsv`; another agent may be using it.
+- Reply with that path instead of a tab link. Someone with Sheets access uploads it later.
+
 ## Gather the inputs first
 
 Ask for these one at a time, in this order. Each answer can be one link or several, and the questions after the spec can be skipped. Skip any question already answered in the arguments or earlier in the conversation, and don't start drafting until you have the spec and the sheet.
@@ -12,7 +19,7 @@ Ask for these one at a time, in this order. Each answer can be one link or sever
 1. **Spec:** links to the spec (gist or markdown). Several parts are fine.
 2. **Designs:** Figma links, per platform if they are separate (web, app, admin). If none are given, use the images in the spec.
 3. **Other files:** anything else relevant, such as HackMD notes, test plans or earlier decisions. Read these for context only; rows still come from the spec and designs.
-4. **Sheet:** the Google Sheet link, usually a fresh copy of the QA template.
+4. **Sheet:** the Google Sheet link, usually a fresh copy of the QA template. Skip without a Google Sheets tool.
 
 Source rules:
 - **Designs:** use the final frames and their sticky notes (the blue boxes) only. Never read Figma comments.

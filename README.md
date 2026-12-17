@@ -1,4 +1,4 @@
-# mark-skills
+# skills
 
 Claude Code skills for QA.
 
@@ -10,9 +10,9 @@ Claude Code skills for QA.
 ## Install
 
 ```bash
-git clone git@github.com:markm10c/mark-skills.git ~/projects/mark-skills
-ln -s ~/projects/mark-skills/prepare-qa-sheet ~/.claude/skills/prepare-qa-sheet
-ln -s ~/projects/mark-skills/qa-test ~/.claude/skills/qa-test
+git clone git@github.com:markm10c/skills.git ~/projects/skills
+ln -s ~/projects/skills/prepare-qa-sheet ~/.claude/skills/prepare-qa-sheet
+ln -s ~/projects/skills/qa-test ~/.claude/skills/qa-test
 ```
 
 Then run `/prepare-qa-sheet` or `/qa-test` in Claude Code.
